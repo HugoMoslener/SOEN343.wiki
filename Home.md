@@ -1,4 +1,4 @@
-### Welcome to the SOEN343 wiki!
+Welcome to the SOEN343 wiki!
 
 * [Meeting Minutes 1 - September 21, 2025](https://github.com/HugoMoslener/SOEN343/wiki/Meeting-Minutes-September-21,-2025)
 * [Meeting Minutes 2 - September 23, 2025 (Morning)](https://github.com/HugoMoslener/SOEN343/wiki/Meeting-Minutes-September-23,-2025-(Morning))
