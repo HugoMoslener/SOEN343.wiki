@@ -9,4 +9,4 @@
 * Finalize the UML domain model using a Draw.io.
 
 **Discussions:**
-* The team used the hand-drawn draft from the previous meeting to create a clean, digital version of the UML domain model using Draw.io.
+* We used the hand-drawn draft from the previous meeting to create a clean, digital version of the UML domain model using Draw.io.
