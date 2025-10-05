@@ -3,7 +3,7 @@
 **Attendees:** 
 * Emy
 * Layla
-* Mohamed
+* Mohamed Ali
 
 **Agenda:**
 * Finalize the UML domain model using a Draw.io.
