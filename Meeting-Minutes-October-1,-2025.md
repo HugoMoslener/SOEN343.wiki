@@ -1,4 +1,4 @@
-**Time:** 1 hour
+**Time:** 4 hours
 
 **Attendees:**
 * Alvin
@@ -8,8 +8,14 @@
 * Layla
 
 **Agenda:**
-* Create GitHub issues for project tasks
+* Work on project documentation and diagrams
+* Begin Spring Boot setup
+* Start with sequence diagram
+
 
 **Discussions:**
-* Created necessary issues on GitHub to organize the project
-* Discussed task distribution among team members
+* Completed Use Case for BMS Core and Station Management
+* Completed Use Case Diagram for user interaction with BMS
+* Finished Package Diagram
+* Started Sequence Diagram
+* Spring Boot setup in progress
