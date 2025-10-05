@@ -4,7 +4,7 @@
 * Alvin
 * Emy
 * Hugo
-* Mohamed
+* Mohamed Ali
 * Layla
 
 **Agenda:**
