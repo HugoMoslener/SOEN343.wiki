@@ -5,7 +5,7 @@
 * Emy
 * Hugo
 * Layla
-* Mohamed
+* Mohamed Ali
 
 **Agenda:**
 * Continue work on the UML domain model.
