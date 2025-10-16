@@ -6,3 +6,4 @@ Welcome to the SOEN343 wiki!
 * [Meeting Minutes 4 - September 24, 2025](https://github.com/HugoMoslener/SOEN343/wiki/Meeting-Minutes-September-24,-2025)
 * [Meeting Minutes 5 - October 1, 2025](https://github.com/HugoMoslener/SOEN343/wiki/Meeting-Minutes-October-1,-2025)
 * [Meeting Minutes 6 - October 2, 2025](https://github.com/HugoMoslener/SOEN343/wiki/Meeting-Minutes-October-2,-2025)
+* [Meeting Minutes 7 - October 6, 2025](https://github.com/HugoMoslener/SOEN343/wiki/Meeting-Minutes-October-6,-2025)
